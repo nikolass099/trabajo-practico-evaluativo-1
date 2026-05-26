@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mundo Gamer - Contacto</title>
+</head>
+<body>
+
+    <header>
+        <h1>Formulario de Contacto y Encuesta Gamer</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Volver a la Página Principal (Index)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Déjanos tu opinión</h2>
+            <p>Completa todos los campos obligatorios para registrarte en nuestro newsletter técnico.</p>
+
+            <form action="procesar_registro.php" method="POST">
+                
+                <p>
+                    <label for="nombre">Nombre y Apellido Gamer:</label><br>
+                    <input type="text" id="nombre" name="nombre_usuario" placeholder="Ej: Cosme Fulanito" required>
+                </p>
+
+                <p>
+                    <label for="consola">¿Cuál es tu plataforma principal?</label><br>
+                    <select id="consola" name="plataforma_preferida" required>
+                        <option value="">-- Selecciona una opción --</option>
+                        <option value="pc">Computadora (PC)</option>
+                        <option value="playstation">PlayStation</option>
+                        <option value="xbox">Xbox</option>
+                        <option value="nintendo">Nintendo Switch</option>
+                    </select>
+                </p>
+
+                <p>
+                    ¿Consideras que los videojuegos ayudan a la lógica matemática?<br>
+                    <input type="radio" id="si" name="logica" value="si" checked>
+                    <label for="si">Sí, totalmente</label><br>
+                    <input type="radio" id="no" name="logica" value="no">
+                    <label for="no">No, no influyen</label>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="terminos" name="acepta_terminos" value="aceptado" required>
+                    <label for="terminos">Acepto recibir notificaciones y políticas de privacidad.</label>
+                </p>
+
+                <p>
+                    <label for="fecha">Fecha de la encuesta:</label><br>
+                    <input type="date" id="fecha" name="fecha_envio" required>
+                </p>
+
+                <p>
+                    <label for="comentarios">Escribe una breve reseña de tu juego favorito:</label><br>
+                    <textarea id="comentarios" name="comentarios_usuario" rows="6" cols="40" placeholder="Escribe tus versos o comentarios aquí..." required></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Enviar mi Formulario</button>
+                    <button type="reset">Limpiar campos</button>
+                </p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mundo Gamer - Formulario Técnico.</p>
+    </footer>
+
+</body>
+</html>
